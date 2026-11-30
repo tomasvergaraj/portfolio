@@ -75,7 +75,7 @@ const Navbar = ({ isDark, toggleDarkMode }: NavbarProps) => {
             <button
               onClick={toggleDarkMode}
               className="p-2 rounded-full text-ink-700 dark:text-ink-200 hover:bg-ink-100 dark:hover:bg-ink-900 transition-colors"
-              aria-label="Toggle dark mode"
+              aria-label={isDark ? "Activar modo claro" : "Activar modo oscuro"}
             >
               {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
@@ -83,7 +83,8 @@ const Navbar = ({ isDark, toggleDarkMode }: NavbarProps) => {
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="md:hidden p-2 rounded-full text-ink-700 dark:text-ink-200 hover:bg-ink-100 dark:hover:bg-ink-900 transition-colors"
-              aria-label="Toggle menu"
+              aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
+              aria-expanded={isOpen}
             >
               {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>

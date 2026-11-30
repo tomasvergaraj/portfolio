@@ -17,8 +17,11 @@ function App() {
     <Router>
       <ScrollToTop />
       <div className="min-h-screen flex flex-col">
+        <a href="#contenido" className="skip-link">
+          Saltar al contenido
+        </a>
         <Navbar isDark={isDark} toggleDarkMode={toggleDarkMode} />
-        <main className="flex-grow">
+        <main id="contenido" tabIndex={-1} className="flex-grow focus:outline-none">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/projects" element={<Projects />} />

@@ -1,276 +1,84 @@
-# 🚀 Portfolio Profesional - React + TypeScript
+# Portafolio de Tomas Vergara
 
-Un portafolio moderno, responsive y profesional desarrollado con las últimas tecnologías web.
+Sitio personal de Tomas Vergara, desarrollador full stack y fundador de [Nexo Software SpA](https://nexosoftware.cl/). Presenta proyectos, experiencia y un formulario de contacto.
 
-![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.2.2-3178C6?logo=typescript)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.1-38B2AC?logo=tailwind-css)
-![Vite](https://img.shields.io/badge/Vite-5.1.0-646CFF?logo=vite)
+Código fuente en [GitHub](https://github.com/tomasvergaraj/portfolio). Desplegado en Vercel.
 
-## ✨ Características
+## Stack
 
-- 🎨 **Diseño Moderno**: Interfaz limpia y profesional con animaciones suaves
-- 🌓 **Modo Oscuro**: Tema claro/oscuro con persistencia en localStorage
-- 📱 **Totalmente Responsive**: Optimizado para desktop, tablet y móvil
-- ⚡ **Rendimiento Óptimo**: Construido con Vite para carga ultrarrápida
-- 🎭 **Animaciones Fluidas**: Implementadas con Framer Motion
-- ♿ **Accesibilidad**: Cumple con estándares WCAG
-- 🔍 **SEO Friendly**: Estructura semántica y metadatos optimizados
+| Área | Tecnología |
+| --- | --- |
+| UI | React 18, TypeScript |
+| Build | Vite 5 |
+| Estilos | Tailwind CSS 3 (paleta propia `ink` / `paper`, tipografía Geist) |
+| Animación | Framer Motion |
+| Routing | React Router 6 |
+| Iconos | Lucide React |
+| Formulario | EmailJS (envío desde el navegador, sin backend) |
+| Efectos gráficos | WebGL sin dependencias (grano de papel y retrato halftone en el hero) |
 
-## 🛠️ Tecnologías Utilizadas
+## Funcionalidades
 
-### Core
-- **React 18.2** - Biblioteca de UI
-- **TypeScript** - Tipado estático
-- **Vite** - Build tool y dev server
+- Tema claro y oscuro con preferencia guardada en `localStorage` y respaldo en `prefers-color-scheme`.
+- Catálogo de proyectos alimentado por un único archivo de datos, con página de detalle por proyecto.
+- Formulario de contacto con estados de envío y error.
+- Diseño responsive, enlace para saltar al contenido y soporte de `prefers-reduced-motion`.
+- Metadatos básicos de SEO y Open Graph, y título dinámico por página.
+- Efectos WebGL diferidos hasta después del primer pintado y desactivados en móvil.
 
-### Estilos
-- **Tailwind CSS** - Framework de utilidades CSS
-- **Framer Motion** - Animaciones y transiciones
-
-### Routing & Icons
-- **React Router DOM** - Navegación SPA
-- **Lucide React** - Iconos modernos
-
-## 📁 Estructura del Proyecto
+## Estructura
 
 ```
-portfolio/
-├── public/              # Archivos estáticos
-├── src/
-│   ├── components/      # Componentes reutilizables
-│   │   ├── Navbar.tsx
-│   │   ├── Footer.tsx
-│   │   └── ProjectCard.tsx
-│   ├── pages/           # Páginas de la aplicación
-│   │   ├── Home.tsx
-│   │   ├── Projects.tsx
-│   │   ├── ProjectDetail.tsx
-│   │   ├── About.tsx
-│   │   └── Contact.tsx
-│   ├── data/            # Datos de proyectos
-│   │   └── projects.json
-│   ├── hooks/           # Custom hooks
-│   │   └── useDarkMode.ts
-│   ├── types/           # Tipos TypeScript
-│   │   └── index.ts
-│   ├── App.tsx          # Componente principal
-│   ├── main.tsx         # Punto de entrada
-│   └── index.css        # Estilos globales
-├── index.html
-├── package.json
-├── tailwind.config.js
-├── tsconfig.json
-└── vite.config.ts
+public/             Recursos estáticos (CV, favicon, imágenes, manifest)
+src/
+  components/       Navbar, Footer, ProjectCard, TechBadges, PaperGrain, HalftonePortrait
+  pages/            Home, Projects, ProjectDetail, About, Contact, NotFound
+  data/             projects.json y mapa de iconos de tecnologías
+  hooks/            useDarkMode, usePageTitle
+  lib/              Utilidades WebGL compartidas
+  types/            Tipos TypeScript
 ```
 
-## 🚀 Instalación y Uso
+## Desarrollo
 
-### Requisitos Previos
-- Node.js 18+ 
-- npm o yarn
+Requisitos: Node.js 18 o superior.
 
-### Instalación
-
-1. **Clonar el repositorio**
-```bash
-git clone https://github.com/usuario/portfolio.git
-cd portfolio
-```
-
-2. **Instalar dependencias**
 ```bash
 npm install
-# o
-yarn install
-```
-
-3. **Iniciar servidor de desarrollo**
-```bash
 npm run dev
-# o
-yarn dev
 ```
 
-El proyecto estará disponible en `http://localhost:3000`
+El servidor de desarrollo queda en `http://localhost:3000`.
 
-### Scripts Disponibles
+| Comando | Descripción |
+| --- | --- |
+| `npm run dev` | Servidor de desarrollo con recarga en caliente |
+| `npm run build` | Chequeo de tipos y build de producción en `dist/` |
+| `npm run preview` | Sirve el build de producción localmente |
+| `npm run lint` | ESLint sobre `src` y archivos de configuración |
 
-```bash
-npm run dev      # Inicia el servidor de desarrollo
-npm run build    # Crea build de producción
-npm run preview  # Preview del build de producción
-npm run lint     # Ejecuta el linter
+## Variables de entorno
+
+El formulario de contacto usa EmailJS. Copia `.env.example` a `.env` y completa los valores:
+
+```
+VITE_EMAILJS_SERVICE_ID=
+VITE_EMAILJS_TEMPLATE_ID=
+VITE_EMAILJS_PUBLIC_KEY=
 ```
 
-## 📝 Personalización
+Estas claves se incluyen en el bundle del cliente por diseño de EmailJS. Restringe el uso por dominio desde el panel de EmailJS.
 
-### 1. Información Personal
+## Contenido
 
-Edita los datos en las páginas para agregar tu información:
+- **Proyectos:** se editan en `src/data/projects.json`. Cada entrada define título, slug, descripción, problema, solución, tecnologías, funcionalidades, imágenes, enlaces y categoría (ver `src/types/index.ts`).
+- **Proyectos destacados de la home:** lista `FEATURED_SLUGS` en `src/pages/Home.tsx`.
+- **Experiencia y stack:** `src/pages/About.tsx`.
+- **Datos de contacto y redes:** `src/pages/Contact.tsx` y `src/components/Footer.tsx`.
+- **Colores y tipografía:** `tailwind.config.js`; variables del tema oscuro en `src/index.css`.
 
-- **Home.tsx**: Nombre, rol y descripción
-- **About.tsx**: Biografía, skills y experiencia
-- **Contact.tsx**: Email, teléfono y redes sociales
+## Despliegue
 
-### 2. Proyectos
+El proyecto se despliega en Vercel. `vercel.json` redirige todas las rutas a `index.html` (SPA) y aplica caché de un año a `/assets`. Configura las variables de entorno de EmailJS en el proyecto de Vercel.
 
-Edita `src/data/projects.json` para agregar tus propios proyectos:
-
-```json
-{
-  "id": 1,
-  "title": "Nombre del Proyecto",
-  "slug": "nombre-proyecto",
-  "shortDescription": "Descripción corta",
-  "fullDescription": "Descripción completa",
-  "problem": "Problema que resuelve",
-  "solution": "Cómo lo resuelve",
-  "technologies": ["React", "Node.js"],
-  "features": ["Feature 1", "Feature 2"],
-  "image": "url-imagen",
-  "gallery": ["url1", "url2"],
-  "demoUrl": "https://demo.com",
-  "repoUrl": "https://github.com/usuario/repo",
-  "category": "Full Stack"
-}
-```
-
-### 3. Colores y Tema
-
-Modifica `tailwind.config.js` para personalizar la paleta de colores:
-
-```javascript
-theme: {
-  extend: {
-    colors: {
-      primary: {
-        // Tus colores personalizados
-      }
-    }
-  }
-}
-```
-
-### 4. Imágenes
-
-Reemplaza las URLs de Unsplash en `projects.json` con tus propias imágenes.
-
-## 🎨 Componentes Principales
-
-### Navbar
-- Navegación responsive
-- Toggle de tema oscuro
-- Menú móvil animado
-- Indicador de ruta activa
-
-### ProjectCard
-- Tarjetas de proyecto con hover effects
-- Links a demo y código
-- Categorías y tecnologías
-- Optimización de imágenes
-
-### Footer
-- Links rápidos
-- Redes sociales
-- Información de contacto
-- Copyright dinámico
-
-## 🔧 Configuración de Producción
-
-### Build
-
-```bash
-npm run build
-```
-
-Esto genera una carpeta `dist/` optimizada para producción.
-
-### Deploy
-
-#### Vercel (Recomendado)
-```bash
-npm i -g vercel
-vercel
-```
-
-#### Netlify
-```bash
-npm i -g netlify-cli
-netlify deploy --prod
-```
-
-#### GitHub Pages
-1. Instala `gh-pages`:
-```bash
-npm install --save-dev gh-pages
-```
-
-2. Agrega scripts en `package.json`:
-```json
-"scripts": {
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-}
-```
-
-3. Deploy:
-```bash
-npm run deploy
-```
-
-## 📱 Responsive Breakpoints
-
-- **Mobile**: < 640px
-- **Tablet**: 640px - 1024px
-- **Desktop**: > 1024px
-
-## ♿ Accesibilidad
-
-- Navegación por teclado completa
-- Atributos ARIA apropiados
-- Contraste de colores WCAG AA
-- Texto alternativo en imágenes
-- Focus visible en elementos interactivos
-
-## 🌐 SEO
-
-- Meta tags optimizados
-- Open Graph tags
-- Sitemap.xml
-- Robots.txt
-- Estructura semántica HTML5
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT. Ver archivo `LICENSE` para más detalles.
-
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas. Por favor:
-
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
-
-## 📧 Contacto
-
-- **Email**: tomas.d.v.j@hotmail.com
-- **LinkedIn**: [linkedin.com/in/usuario](https://www.linkedin.com/in/tomas-vergara-5ba752216/)
-- **GitHub**: [github.com/usuario](https://github.com/tomasvergaraj)
-
-## 🙏 Agradecimientos
-
-- [React](https://react.dev/)
-- [Vite](https://vitejs.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [Framer Motion](https://www.framer.com/motion/)
-- [Lucide Icons](https://lucide.dev/)
-
----
-
-⭐ Si te gusta este proyecto, no olvides darle una estrella en GitHub!
-
-Hecho con ❤️ y React
+El build también funciona en cualquier hosting estático: `npm run build` y publicar `dist/` con una regla de fallback a `index.html`.

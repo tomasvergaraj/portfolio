@@ -6,7 +6,7 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: Github, href: 'https://github.com/tomasvergaraj', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/tomas-vergara-5ba752216/', label: 'LinkedIn' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/tomasvergaraj/', label: 'LinkedIn' },
     { icon: Mail, href: 'mailto:contacto@nexosoftware.cl', label: 'Email' },
   ];
 
