@@ -32,7 +32,9 @@ void main() {
   float n1 = hash(gl_FragCoord.xy);
   float n2 = hash(gl_FragCoord.xy * 0.5 + 17.0);
   float a = mix(n1, n2, 0.5) * uIntensity;
-  gl_FragColor = vec4(uColor, a);
+  // Alfa premultiplicado: con color claro (modo oscuro) un valor sin premultiplicar
+  // es inválido (rgb > a) y algunos navegadores/GPU lo componen como casi blanco.
+  gl_FragColor = vec4(uColor * a, a);
 }
 `;
 
@@ -91,7 +93,7 @@ const PaperGrain = ({ intensity = 0.08 }: PaperGrainProps) => {
 
       const options: WebGLContextAttributes = {
         alpha: true,
-        premultipliedAlpha: false,
+        premultipliedAlpha: true,
         antialias: false,
         depth: false,
         stencil: false,
