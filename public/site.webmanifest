@@ -1,11 +1,11 @@
 {
-  "name": "Mi Portafolio",
-  "short_name": "Portafolio",
-  "description": "Portafolio profesional de desarrollo web.",
+  "name": "Tomas Vergara · Full Stack Developer",
+  "short_name": "Tomas Vergara",
+  "description": "Portafolio de Tomas Vergara, desarrollador full stack y fundador de Nexo Software SpA.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#2563eb",
+  "background_color": "#0E0F11",
+  "theme_color": "#1E2A3A",
   "icons": [
     {
       "src": "/favicon.svg",

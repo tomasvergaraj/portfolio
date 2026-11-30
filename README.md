@@ -2,7 +2,7 @@
 
 Sitio personal de Tomas Vergara, desarrollador full stack y fundador de [Nexo Software SpA](https://nexosoftware.cl/). Presenta proyectos, experiencia y un formulario de contacto.
 
-Código fuente en [GitHub](https://github.com/tomasvergaraj/portfolio). Desplegado en Vercel.
+Sitio: [portfolio-tvj.vercel.app](https://portfolio-tvj.vercel.app/). Código fuente en [GitHub](https://github.com/tomasvergaraj/portfolio), desplegado en Vercel.
 
 ## Stack
 
@@ -23,7 +23,7 @@ Código fuente en [GitHub](https://github.com/tomasvergaraj/portfolio). Desplega
 - Catálogo de proyectos alimentado por un único archivo de datos, con página de detalle por proyecto.
 - Formulario de contacto con estados de envío y error.
 - Diseño responsive, enlace para saltar al contenido y soporte de `prefers-reduced-motion`.
-- Metadatos básicos de SEO y Open Graph, y título dinámico por página.
+- SEO: metadatos Open Graph y Twitter, URL canónica, `robots.txt`, `sitemap.xml` y título dinámico por página.
 - Efectos WebGL diferidos hasta después del primer pintado y desactivados en móvil.
 
 ## Estructura
