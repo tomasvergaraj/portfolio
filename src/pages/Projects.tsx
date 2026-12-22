@@ -5,34 +5,18 @@ import projectsData from '../data/projects.json';
 import { Project } from '../types';
 import { usePageTitle } from '../hooks/usePageTitle';
 
-const featuredOrder = [
-  'nexo-fitness',
-  'arcade-invaders',
-  'sistema-sumariales',
-  'minimarket-pos',
-];
-
 const Projects = () => {
   usePageTitle('Proyectos');
 
   const [filter, setFilter] = useState<string>('all');
   const projects = projectsData.projects as Project[];
 
-  const sortedProjects = [...projects].sort((a, b) => {
-    const aPriority = featuredOrder.indexOf(a.slug);
-    const bPriority = featuredOrder.indexOf(b.slug);
-    if (aPriority === -1 && bPriority === -1) return 0;
-    if (aPriority === -1) return 1;
-    if (bPriority === -1) return -1;
-    return aPriority - bPriority;
-  });
-
-  const categories = ['all', ...Array.from(new Set(sortedProjects.map((project) => project.category)))];
+  const categories = ['all', ...Array.from(new Set(projects.map((project) => project.category)))];
 
   const filteredProjects =
     filter === 'all'
-      ? sortedProjects
-      : sortedProjects.filter((project) => project.category === filter);
+      ? projects
+      : projects.filter((project) => project.category === filter);
 
   return (
     <div className="pt-32 pb-24">

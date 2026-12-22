@@ -8,7 +8,7 @@ import TechBadges from '../components/TechBadges';
 import PaperGrain from '../components/PaperGrain';
 import HalftonePortrait from '../components/HalftonePortrait';
 
-const FEATURED_SLUGS = ['nexo-fitness', 'hambuscador', 'minimarket-pos'];
+const FEATURED_SLUGS = ['nexo-factura', 'hambuscador', 'navaxa', 'nexo-fitness'];
 
 const Home = () => {
   usePageTitle();

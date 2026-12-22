@@ -39,6 +39,16 @@ src/
   types/            Tipos TypeScript
 ```
 
+## Contenido compartido
+
+La experiencia, el stack, los proyectos principales, sus capturas y el CV se editan en el [portafolio 3D](https://github.com/tomasvergaraj/portfolio-3d) y se traen con:
+
+```bash
+npm run sync
+```
+
+Los demás proyectos (E-Commerce, Taskflow y otros) se editan aquí, en `src/data/projects.json`.
+
 ## Desarrollo
 
 Requisitos: Node.js 18 o superior.

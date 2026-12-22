@@ -1,48 +1,14 @@
 import { motion } from 'framer-motion';
-import { Download, ArrowUpRight } from 'lucide-react';
+import { Download } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import perfil from '../data/perfil.json';
 import { usePageTitle } from '../hooks/usePageTitle';
+
+// Se trae del portafolio 3D con `npm run sync`.
+const { skills, experience } = perfil;
 
 const About = () => {
   usePageTitle('Sobre mí');
-
-  const skills = [
-    {
-      category: 'Frontend',
-      items: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS'],
-    },
-    {
-      category: 'Backend',
-      items: ['Node.js', 'Express', 'PostgreSQL', 'Prisma'],
-    },
-    {
-      category: 'Herramientas',
-      items: ['Git', 'Docker', 'Vercel'],
-    },
-  ];
-
-  const experience: {
-    role: string;
-    company: string;
-    period: string;
-    description: string;
-    link?: string;
-  }[] = [
-    {
-      role: 'Fundador & Full Stack Developer',
-      company: 'Nexo Software SpA',
-      period: '2026 — Presente',
-      description:
-        'Fundé Nexo Software SpA, empresa enfocada en desarrollo de software a medida. Lancé Nexo Fitness, SaaS para gestión de gimnasios, como primer producto propio.',
-      link: 'https://nexosoftware.cl/',
-    },
-    {
-      role: 'Full Stack Developer',
-      company: 'HBQP',
-      period: '2025 — Presente',
-      description: 'Desarrollo de aplicaciones web escalables con React y Node.js.',
-    },
-  ];
 
   return (
     <div className="pt-32 pb-24">
@@ -70,7 +36,8 @@ const About = () => {
           </div>
           <div className="md:col-span-9 space-y-6 text-lg text-ink-700 dark:text-ink-300 leading-relaxed max-w-prose-narrow">
             <p>
-              Soy desarrollador full stack y fundador de{' '}
+              Soy desarrollador full stack. Trabajo en Laudus, un ERP/POS SaaS,
+              y fundé{' '}
               <a
                 href="https://nexosoftware.cl/"
                 target="_blank"
@@ -141,29 +108,17 @@ const About = () => {
             {experience.map((job, index) => (
               <div key={index} className="grid sm:grid-cols-12 gap-6">
                 <div className="sm:col-span-3 font-mono text-sm text-ink-500 dark:text-ink-400">
-                  {job.period}
+                  {job.when}
                 </div>
                 <div className="sm:col-span-9">
                   <h3 className="text-xl font-medium text-ink-900 dark:text-ink-50 mb-1">
                     {job.role}
                   </h3>
                   <div className="mb-3">
-                    {job.link ? (
-                      <a
-                        href={job.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-ink-700 dark:text-ink-200 underline underline-offset-4 decoration-ink-300 hover:decoration-ink-900 dark:hover:decoration-ink-100"
-                      >
-                        {job.company}
-                        <ArrowUpRight className="w-3.5 h-3.5" />
-                      </a>
-                    ) : (
-                      <span className="text-ink-700 dark:text-ink-200">{job.company}</span>
-                    )}
+                    <span className="text-ink-700 dark:text-ink-200">{job.org}</span>
                   </div>
                   <p className="text-ink-600 dark:text-ink-300 leading-relaxed max-w-prose-narrow">
-                    {job.description}
+                    {job.text}
                   </p>
                 </div>
               </div>

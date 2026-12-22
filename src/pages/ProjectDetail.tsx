@@ -84,9 +84,12 @@ const ProjectDetail = () => {
             <img
               src={project.gallery[0]}
               alt={`${project.title} — vista principal`}
-              className="w-full aspect-[16/9] object-cover"
+              className="w-full aspect-[16/10] object-cover object-top"
             />
           </div>
+          {project.demoData && (
+            <p className="text-sm text-ink-500 dark:text-ink-400">Captura con datos de demostración.</p>
+          )}
           {project.gallery.length > 1 && (
             <div className="grid md:grid-cols-2 gap-4">
               {project.gallery.slice(1).map((image, index) => (
@@ -108,14 +111,20 @@ const ProjectDetail = () => {
 
         <div className="grid lg:grid-cols-12 gap-16">
           <div className="lg:col-span-8 space-y-20">
-            <section>
-              <p className="eyebrow mb-6">Sobre el proyecto</p>
-              <p className="text-lg text-ink-700 dark:text-ink-200 leading-relaxed max-w-prose-narrow">
-                {project.fullDescription}
-              </p>
-            </section>
+            {project.fullDescription && (
+              <section>
+                <p className="eyebrow mb-6">Sobre el proyecto</p>
+                <p className="text-lg text-ink-700 dark:text-ink-200 leading-relaxed max-w-prose-narrow">
+                  {project.fullDescription}
+                </p>
+              </section>
+            )}
 
-            <section className="grid md:grid-cols-2 gap-12 pt-16 border-t border-ink-200 dark:border-ink-800">
+            <section
+              className={`grid md:grid-cols-2 gap-12 ${
+                project.fullDescription ? 'pt-16 border-t border-ink-200 dark:border-ink-800' : ''
+              }`}
+            >
               <div>
                 <p className="eyebrow mb-4">El problema</p>
                 <p className="text-ink-700 dark:text-ink-200 leading-relaxed">
@@ -129,6 +138,17 @@ const ProjectDetail = () => {
                 </p>
               </div>
             </section>
+
+            {project.status && project.status.length > 0 && (
+              <section className="pt-16 border-t border-ink-200 dark:border-ink-800">
+                <p className="eyebrow mb-6">Hoy</p>
+                <ul className="space-y-2 text-lg text-ink-800 dark:text-ink-100">
+                  {project.status.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             <section className="pt-16 border-t border-ink-200 dark:border-ink-800">
               <p className="eyebrow mb-8">Características</p>

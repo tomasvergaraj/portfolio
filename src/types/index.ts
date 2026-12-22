@@ -14,6 +14,8 @@ export interface Project {
   solution: string;
   technologies: string[];
   features: string[];
+  status?: string[];
+  demoData?: boolean;
   image: string;
   gallery: string[];
   demoUrl: string;

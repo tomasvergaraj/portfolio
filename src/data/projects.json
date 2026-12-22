@@ -1,6 +1,346 @@
 {
   "projects": [
     {
+      "id": 14,
+      "title": "Nexo Factura",
+      "slug": "nexo-factura",
+      "shortDescription": "Facturación electrónica para Chile: emite, timbra, firma y envía documentos al SII. En producción.",
+      "fullDescription": "",
+      "problem": "Emitir una factura electrónica en Chile exige folios autorizados, timbre, firma digital y envío al SII. Basta que falle un paso para quedarse sin documento válido.",
+      "solution": "Construí una plataforma multiempresa que cubre el ciclo completo: calcula el IVA, arma y valida el XML, lo timbra, lo firma y lo envía. Si el SII no responde, el documento queda en contingencia y se reintenta.",
+      "technologies": [
+        "Java 21",
+        "Spring Boot 3",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "features": [
+        "Facturas, boletas y notas de crédito y débito",
+        "Folios seguros aunque se emita en paralelo",
+        "Libros de compra y venta firmados y enviados al SII",
+        "Certificado digital cifrado por empresa"
+      ],
+      "status": [
+        "Nexo Software opera con este sistema, autorizado por el SII",
+        "Emite 6 tipos de documento tributario",
+        "Más de 300 pruebas automáticas"
+      ],
+      "image": "/proyectos/nexo-factura.webp",
+      "gallery": [
+        "/proyectos/nexo-factura.webp"
+      ],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/tomasvergaraj/nexo-factura",
+      "category": "Full Stack",
+      "demoData": false
+    },
+    {
+      "id": 9,
+      "title": "Hambuscador",
+      "slug": "hambuscador",
+      "shortDescription": "Buscador y ranking de hamburgueserías de todo Chile, con más de 1.450 locales y mapa propio.",
+      "fullDescription": "Hambuscador es una plataforma comunitaria que reúne hamburgueserías de las 16 regiones de Chile. Permite buscar por barrio, comuna o cocina, ver detalle del local con horarios y rating, dejar reseñas con fotos, seguir a otros usuarios y reclamar locales como dueño. Construida con Next.js 15 (App Router, RSC), Auth.js v5, Drizzle ORM y PostgreSQL con PostGIS para búsquedas geográficas. Despliegue en Vercel + Neon + Cloudflare R2 para fotos y PMTiles vectoriales propios para el mapa. Incluye PWA instalable con notificaciones push, OG images dinámicas, sitemap dinámico y panel admin completo (moderación, claims, analytics de búsqueda).",
+      "problem": "No existía un lugar dedicado en Chile para descubrir hamburgueserías con reseñas confiables. Las apps generalistas mezclan rubros.",
+      "solution": "Construí una plataforma pensada primero para el celular, con búsqueda geográfica, mapa interactivo, reseñas con fotos y un flujo para que los dueños reclamen su local. Cubre las 16 regiones.",
+      "technologies": [
+        "Next.js 15",
+        "React 19",
+        "PostgreSQL",
+        "PostGIS",
+        "Drizzle",
+        "MapLibre"
+      ],
+      "features": [
+        "Búsqueda por cercanía con PostGIS",
+        "Mapa vectorial servido por el propio sitio",
+        "App instalable con notificaciones",
+        "Panel de moderación y analítica de búsquedas"
+      ],
+      "image": "/proyectos/hambuscador.webp",
+      "gallery": [
+        "/proyectos/hambuscador.webp"
+      ],
+      "demoUrl": "https://hambuscador.cl",
+      "repoUrl": "https://github.com/tomasvergaraj/hambuscador",
+      "category": "Full Stack",
+      "status": [
+        "En línea en hambuscador.cl",
+        "Más de 1.450 locales publicados en las 16 regiones"
+      ],
+      "demoData": true
+    },
+    {
+      "id": 15,
+      "title": "Navaxa",
+      "slug": "navaxa",
+      "shortDescription": "Sistema para barberías que recuerda a cada cliente: agenda, historial de cortes en fotos y recomendación con IA.",
+      "fullDescription": "",
+      "problem": "Una barbería necesita saber qué corte lleva cada cliente, cuándo hay hora libre y cuánto le toca a cada barbero, todo en un mismo lugar.",
+      "solution": "Construí un SaaS que reúne un CRM con historial visual de cortes, agenda con disponibilidad real, comisiones por barbero y mensajes automáticos, y que sugiere el próximo corte con IA.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Claude API",
+        "Turborepo"
+      ],
+      "features": [
+        "Historial de cortes en imágenes por cliente",
+        "Agenda con disponibilidad real",
+        "Comisiones por barbero",
+        "Mensajes automáticos por WhatsApp y correo"
+      ],
+      "status": [
+        "En línea en navaxa.cl, con prueba gratis de 14 días"
+      ],
+      "image": "/proyectos/navaxa.webp",
+      "gallery": [
+        "/proyectos/navaxa.webp"
+      ],
+      "demoUrl": "https://navaxa.cl",
+      "repoUrl": "https://github.com/tomasvergaraj/navaxa",
+      "category": "Full Stack",
+      "demoData": false
+    },
+    {
+      "id": 7,
+      "title": "Nexo Fitness",
+      "slug": "nexo-fitness",
+      "shortDescription": "Gestión integral de gimnasios: socios, planes, pagos y vencimientos. En producción.",
+      "fullDescription": "Nexo Fitness es el primer producto SaaS de Nexo Software SpA, diseñado para la administración integral de gimnasios. Permite gestionar socios, planes de membresía y pagos desde una plataforma web centralizada, ya disponible en producción en nexofitness.cl. El sistema está containerizado con Docker y Docker Compose para facilitar el despliegue y la operación multi-tenant.",
+      "problem": "Los gimnasios pequeños y medianos no tienen herramientas accesibles para gestionar socios, controlar vencimientos y administrar pagos.",
+      "solution": "Desarrollé un SaaS con panel de administración, gestión de socios y control de membresías, donde varios gimnasios operan aislados en una misma plataforma.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "Webpay",
+        "Docker"
+      ],
+      "features": [
+        "Socios, planes y membresías",
+        "Alertas de vencimiento",
+        "Administración de pagos",
+        "Panel de estadísticas"
+      ],
+      "image": "/proyectos/nexo-fitness.webp",
+      "gallery": [
+        "/proyectos/nexo-fitness.webp"
+      ],
+      "demoUrl": "https://nexofitness.cl/",
+      "repoUrl": "",
+      "category": "Full Stack",
+      "status": [
+        "En línea en nexofitness.cl, con prueba gratis de 14 días",
+        "Cobra con Webpay y Transbank"
+      ],
+      "demoData": false
+    },
+    {
+      "id": 6,
+      "title": "Nexo POS",
+      "slug": "minimarket-pos",
+      "shortDescription": "Punto de venta para minimarkets que funciona sin internet, con caja de escritorio y app en red local.",
+      "fullDescription": "Aplicación de escritorio multiplataforma para punto de venta en minimarket. Construida con Electron y TypeScript, permite gestionar ventas, productos e inventario desde cualquier computador sin depender de conexión a internet. Pensada para ser escalable y adaptable a distintos tamaños de negocio.",
+      "problem": "Los minimarkets necesitan un punto de venta accesible, rápido y confiable que no dependa de internet.",
+      "solution": "Desarrollé una caja de escritorio con Electron, una app para celular y tablet en la red local y un panel de administración con reportes.",
+      "technologies": [
+        "FastAPI",
+        "React",
+        "Electron",
+        "PostgreSQL"
+      ],
+      "features": [
+        "Ventas e inventario sin internet",
+        "Uso con teclado y escáner",
+        "App instalable en la red local",
+        "Reportes en el panel web"
+      ],
+      "image": "/proyectos/nexo-pos.webp",
+      "gallery": [
+        "/proyectos/nexo-pos.webp"
+      ],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/tomasvergaraj/minimarket-pos",
+      "category": "Full Stack",
+      "status": [],
+      "demoData": true
+    },
+    {
+      "id": 12,
+      "title": "NexoCotiza",
+      "slug": "nexocotiza",
+      "shortDescription": "Cotizaciones profesionales en PDF o Word, 100% en el navegador y sin registro.",
+      "fullDescription": "NexoCotiza es un producto de Nexo Software SpA que permite a pymes y freelancers en Chile crear cotizaciones profesionales y exportarlas a PDF o Word en minutos. Funciona 100% en el navegador, sin backend y sin registro: los datos de la empresa, el logo y el borrador se guardan localmente en IndexedDB. Trata CLP, RUT (validación módulo 11) e IVA chilenos como ciudadanos de primera clase, con una tabla de ítems que calcula neto, IVA y total en tiempo real. Construido con Astro y React, instalable como PWA y operativo offline.",
+      "problem": "Las pymes y freelancers necesitan enviar cotizaciones de aspecto profesional sin pagar software contable ni crear una cuenta.",
+      "solution": "Desarrollé una herramienta gratuita que calcula el IVA, valida el RUT y exporta la cotización directamente en el navegador, sin servidores.",
+      "technologies": [
+        "Astro",
+        "React",
+        "IndexedDB",
+        "PWA"
+      ],
+      "features": [
+        "Exporta a PDF y Word",
+        "Neto, IVA y total automáticos",
+        "Datos guardados solo en el dispositivo",
+        "Funciona sin conexión"
+      ],
+      "image": "/proyectos/nexocotiza.webp",
+      "gallery": [
+        "/proyectos/nexocotiza.webp"
+      ],
+      "demoUrl": "https://cotiza.nexosoftware.cl",
+      "repoUrl": "https://github.com/tomasvergaraj/nexo-cotiza",
+      "category": "Frontend",
+      "status": [],
+      "demoData": false
+    },
+    {
+      "id": 13,
+      "title": "Nexo Transcriptor",
+      "slug": "nexo-transcriptor",
+      "shortDescription": "Transcribe audio a texto con Whisper y lo exporta a Word, con progreso en tiempo real.",
+      "fullDescription": "Nexo Transcriptor es una herramienta de Nexo Software SpA que convierte grabaciones de audio en texto editable y lo exporta a un documento Word (.docx). El backend en FastAPI usa faster-whisper (CTranslate2) para transcribir, con una cola persistente Redis + Celery que desacopla la web del procesamiento y reporta el progreso por segmento en tiempo real. El frontend en React permite editar el texto, mostrar marcas de tiempo y descargar el .docx. Todo containerizado con Docker (web, worker, Redis y nginx) y listo para desplegar con Caddy y TLS automático. El audio se procesa en el servidor y se borra apenas termina.",
+      "problem": "Transcribir reuniones o entrevistas a mano es lento, y las herramientas en la nube obligan a subir audio sensible a terceros.",
+      "solution": "Construí una app autohospedable que transcribe en el propio servidor con una cola de trabajos, deja editar el texto y borra el audio apenas termina.",
+      "technologies": [
+        "FastAPI",
+        "faster-whisper",
+        "Redis",
+        "Celery",
+        "React",
+        "Docker"
+      ],
+      "features": [
+        "Progreso real por segmento",
+        "Edición con marcas de tiempo",
+        "Exporta a Word",
+        "Cola que escala con más procesos"
+      ],
+      "image": "/proyectos/nexo-transcriptor.webp",
+      "gallery": [
+        "/proyectos/nexo-transcriptor.webp"
+      ],
+      "demoUrl": "https://transcribe.nexosoftware.cl",
+      "repoUrl": "https://github.com/tomasvergaraj/nexo-transcribe",
+      "category": "Full Stack",
+      "status": [],
+      "demoData": true
+    },
+    {
+      "id": 10,
+      "title": "Fertomart",
+      "slug": "fertomart-landing",
+      "shortDescription": "Sitio para una banquetería con 25 años en la Región de Valparaíso.",
+      "fullDescription": "Landing corporativa construida con Astro para Fertomart, empresa de banquetería con 25 años de experiencia en la Región de Valparaíso. Incluye galería interactiva con carrusel mobile y lightbox swipeable, sección de reels de video estilo redes sociales (cocina, montaje, parrilladas), formulario que arma el mensaje y abre WhatsApp con la cotización lista, panel integrado de reseñas de Google y un trabajo de SEO local profundo apuntado a Hijuelas, Quillota y toda la Quinta Región.",
+      "problem": "Una empresa familiar con 25 años de trayectoria no aparecía en búsquedas locales ni tenía cómo recibir cotizaciones en línea.",
+      "solution": "Construí un sitio rápido con galería, videos y posicionamiento local, y un formulario que abre WhatsApp con la cotización ya escrita.",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "SEO local",
+        "WhatsApp"
+      ],
+      "features": [
+        "Galería y videos que cargan al verse",
+        "Cotización por WhatsApp",
+        "Reseñas de Google integradas",
+        "Datos estructurados para buscadores"
+      ],
+      "image": "/proyectos/fertomart.webp",
+      "gallery": [
+        "/proyectos/fertomart.webp"
+      ],
+      "demoUrl": "https://fertomart.cl/",
+      "repoUrl": "https://github.com/tomasvergaraj/fertomart-landing",
+      "category": "Frontend",
+      "status": [],
+      "demoData": false
+    },
+    {
+      "id": 11,
+      "title": "Bugueño Hormigones",
+      "slug": "bugueno-hormigones",
+      "shortDescription": "Sitio corporativo para una planta certificada de hormigón en Hijuelas.",
+      "fullDescription": "Landing page para Bugueño Hormigones, empresa especializada en venta y despacho de hormigón premezclado en la Quinta Región. Diseñada con foco en conversión rápida: secciones de confianza para mostrar la planta certificada, galería de faenas y flota, cobertura regional visible y CTAs directos a WhatsApp, teléfono y correo. Optimizada para SEO local en Hijuelas y comunas cercanas.",
+      "problem": "Una planta certificada con clientela técnica necesitaba una vitrina que diera confianza y permitiera cotizar rápido.",
+      "solution": "Construí un sitio limpio con la planta, las certificaciones, la flota y las obras, y accesos directos a WhatsApp, teléfono y correo.",
+      "technologies": [
+        "React",
+        "Vite",
+        "SEO local",
+        "WhatsApp"
+      ],
+      "features": [
+        "Mensajes de WhatsApp ya escritos",
+        "Galería de faenas y flota",
+        "Cobertura regional visible",
+        "Posicionamiento local"
+      ],
+      "image": "/proyectos/bugueno-hormigones.webp",
+      "gallery": [
+        "/proyectos/bugueno-hormigones.webp"
+      ],
+      "demoUrl": "https://buguenohormigones.cl/",
+      "repoUrl": "",
+      "category": "Frontend",
+      "status": [],
+      "demoData": false
+    },
+    {
+      "id": 5,
+      "title": "Sistema de Sumariales",
+      "slug": "sistema-sumariales",
+      "shortDescription": "Registro y seguimiento de procesos sumariales, con cálculo automático de plazos legales.",
+      "fullDescription": "Un sistema privado diseñado para la gestión integral de procesos sumariales. Permite registrar casos, controlar plazos legales automáticamente, gestionar cambios de fiscal, dar seguimiento a las etapas del proceso y mantener una trazabilidad completa de todas las acciones.",
+      "problem": "Llevar procesos sumariales a mano se presta para errores, dificulta controlar los plazos legales y no deja trazabilidad para auditorías.",
+      "solution": "Desarrollé un sistema que calcula los plazos, ordena las etapas y los cambios de fiscal, avisa en tiempo real y guarda el historial completo.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Firebase",
+        "Zustand",
+        "Zod"
+      ],
+      "features": [
+        "Plazos legales automáticos",
+        "Permisos por rol",
+        "Notificaciones en tiempo real",
+        "Exportación a Excel"
+      ],
+      "image": "/proyectos/sistema-sumariales.webp",
+      "gallery": [
+        "/proyectos/sistema-sumariales.webp"
+      ],
+      "demoUrl": "https://sistema-sumariales-demo.vercel.app/",
+      "repoUrl": "https://github.com/tomasvergaraj/sistema-sumariales",
+      "category": "Full Stack",
+      "demoCredentials": [
+        {
+          "email": "admin@demo.com",
+          "password": "123456",
+          "role": "Admin"
+        },
+        {
+          "email": "juridica@demo.com",
+          "password": "123456",
+          "role": "Jurídica"
+        },
+        {
+          "email": "viewer@demo.com",
+          "password": "123456",
+          "role": "Viewer"
+        }
+      ],
+      "status": [],
+      "demoData": true
+    },
+    {
       "id": 1,
       "title": "E-Commerce",
       "slug": "e-commerce",
@@ -131,128 +471,6 @@
       "category": "Frontend"
     },
     {
-      "id": 5,
-      "title": "Sistema de Sumariales",
-      "slug": "sistema-sumariales",
-      "shortDescription": "Sistema web para registrar, controlar y dar seguimiento a procesos sumariales con gestión de plazos legales y trazabilidad.",
-      "fullDescription": "Un sistema privado diseñado para la gestión integral de procesos sumariales. Permite registrar casos, controlar plazos legales automáticamente, gestionar cambios de fiscal, dar seguimiento a las etapas del proceso y mantener una trazabilidad completa de todas las acciones.",
-      "problem": "La gestión manual de procesos sumariales es propensa a errores, dificulta el control de plazos legales y carece de trazabilidad adecuada para auditorías.",
-      "solution": "Desarrollé un sistema web completo que automatiza el cálculo de plazos, gestiona el ciclo de fiscales, implementa flujos de trabajo para revisiones legales y proporciona notificaciones en tiempo real con exportación de datos.",
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Vite",
-        "Firebase",
-        "Firestore",
-        "TailwindCSS",
-        "Zustand",
-        "React Hook Form",
-        "Zod"
-      ],
-      "features": [
-        "Cálculo automático de plazos legales",
-        "Gestión de ciclo de fiscales",
-        "Determinación automática de etapas del proceso",
-        "Sistema de notificaciones en tiempo real",
-        "Filtros avanzados y búsqueda",
-        "Exportación a Excel",
-        "Control de acceso basado en roles",
-        "Historial completo de cambios"
-      ],
-      "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=600&fit=crop",
-      "gallery": [
-        "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&h=600&fit=crop"
-      ],
-      "demoUrl": "https://sistema-sumariales-demo.vercel.app/",
-      "repoUrl": "https://github.com/tomasvergaraj/sistema-sumariales",
-      "category": "Full Stack",
-      "demoCredentials": [
-        {
-          "email": "admin@demo.com",
-          "password": "123456",
-          "role": "Admin"
-        },
-        {
-          "email": "juridica@demo.com",
-          "password": "123456",
-          "role": "Jurídica"
-        },
-        {
-          "email": "viewer@demo.com",
-          "password": "123456",
-          "role": "Viewer"
-        }
-      ]
-    },
-    {
-      "id": 6,
-      "title": "Minimarket POS",
-      "slug": "minimarket-pos",
-      "shortDescription": "Sistema de punto de venta (POS) escalable para minimarket, desarrollado con Electron para uso en escritorio.",
-      "fullDescription": "Aplicación de escritorio multiplataforma para punto de venta en minimarket. Construida con Electron y TypeScript, permite gestionar ventas, productos e inventario desde cualquier computador sin depender de conexión a internet. Pensada para ser escalable y adaptable a distintos tamaños de negocio.",
-      "problem": "Los minimarkets necesitan una solución de punto de venta accesible, rápida y que funcione de forma confiable sin depender de internet, a un costo razonable.",
-      "solution": "Desarrollé una aplicación de escritorio con Electron que centraliza ventas, inventario y productos en una sola interfaz, con operación offline y posibilidad de escalar a múltiples cajas.",
-      "technologies": [
-        "TypeScript",
-        "Electron",
-        "React",
-        "TailwindCSS"
-      ],
-      "features": [
-        "Registro y procesamiento de ventas",
-        "Gestión de inventario y productos",
-        "Operación offline (sin internet)",
-        "Generación de boletas",
-        "Historial de transacciones",
-        "Interfaz optimizada para teclado y escáner"
-      ],
-      "image": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=800&h=600&fit=crop",
-      "gallery": [
-        "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1556742031-c6961e8560b0?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop"
-      ],
-      "demoUrl": "",
-      "repoUrl": "https://github.com/tomasvergaraj/minimarket-pos",
-      "category": "Full Stack"
-    },
-    {
-      "id": 7,
-      "title": "Nexo Fitness",
-      "slug": "nexo-fitness",
-      "shortDescription": "Producto SaaS de Nexo Software SpA para la gestión integral de gimnasios: socios, planes, pagos y vencimientos.",
-      "fullDescription": "Nexo Fitness es el primer producto SaaS de Nexo Software SpA, diseñado para la administración integral de gimnasios. Permite gestionar socios, planes de membresía y pagos desde una plataforma web centralizada, ya disponible en producción en nexofitness.cl. El sistema está containerizado con Docker y Docker Compose para facilitar el despliegue y la operación multi-tenant.",
-      "problem": "Los gimnasios pequeños y medianos carecen de herramientas accesibles para gestionar socios, controlar vencimientos de membresías y administrar pagos de forma eficiente.",
-      "solution": "Desarrollé un SaaS completo con panel de administración, gestión de socios y control de membresías, containerizado con Docker para un despliegue rápido y escalable.",
-      "technologies": [
-        "TypeScript",
-        "React",
-        "Node.js",
-        "Docker",
-        "Docker Compose",
-        "TailwindCSS"
-      ],
-      "features": [
-        "Gestión de socios y membresías",
-        "Control de vencimientos y alertas",
-        "Administración de planes y pagos",
-        "Panel de estadísticas",
-        "Despliegue containerizado con Docker",
-        "Multi-tenant (soporte para múltiples gimnasios)"
-      ],
-      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=600&fit=crop",
-      "gallery": [
-        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&h=600&fit=crop"
-      ],
-      "demoUrl": "https://nexofitness.cl/",
-      "repoUrl": "https://github.com/tomasvergaraj/nexo-fitness",
-      "category": "Full Stack"
-    },
-    {
       "id": 8,
       "title": "PDF Transcriptor",
       "slug": "pdf-transcriptor",
@@ -285,184 +503,6 @@
       ],
       "demoUrl": "",
       "repoUrl": "https://github.com/tomasvergaraj/pdf-transcriptor",
-      "category": "Full Stack"
-    },
-    {
-      "id": 9,
-      "title": "Hambuscador",
-      "slug": "hambuscador",
-      "shortDescription": "Webapp y PWA mobile-first para descubrir, calificar y compartir hamburgueserías en todo Chile, con búsqueda geográfica, mapa interactivo y reseñas de la comunidad.",
-      "fullDescription": "Hambuscador es una plataforma comunitaria que reúne hamburgueserías de las 16 regiones de Chile. Permite buscar por barrio, comuna o cocina, ver detalle del local con horarios y rating, dejar reseñas con fotos, seguir a otros usuarios y reclamar locales como dueño. Construida con Next.js 15 (App Router, RSC), Auth.js v5, Drizzle ORM y PostgreSQL con PostGIS para búsquedas geográficas. Despliegue en Vercel + Neon + Cloudflare R2 para fotos y PMTiles vectoriales propios para el mapa. Incluye PWA instalable con notificaciones push, OG images dinámicas, sitemap dinámico y panel admin completo (moderación, claims, analytics de búsqueda).",
-      "problem": "No existía un lugar dedicado en Chile para descubrir hamburgueserías locales con reseñas confiables. Las apps generalistas mezclan rubros y los foodies no tienen un espacio propio para compartir hallazgos.",
-      "solution": "Construí una plataforma vertical enfocada en hamburguesas, con UX mobile-first, búsqueda geo precisa (PostGIS + ST_DWithin), mapa con clusters branded (MapLibre + PMTiles self-host), sistema de reseñas con fotos, claim flow para dueños y branding chileno reconocible. Hoy en producción con 1.481 locales aprobados.",
-      "technologies": [
-        "Next.js 15",
-        "React 19",
-        "TypeScript",
-        "PostgreSQL",
-        "PostGIS",
-        "Drizzle ORM",
-        "Auth.js v5",
-        "MapLibre",
-        "Cloudflare R2",
-        "TailwindCSS"
-      ],
-      "features": [
-        "Búsqueda geográfica con PostGIS (ST_DWithin + índice GIST)",
-        "Mapa interactivo con PMTiles vectoriales self-hosted",
-        "PWA instalable con Web Push (VAPID) y share target",
-        "Reseñas con fotos, ratings agregados y feed de notificaciones",
-        "Perfiles públicos /u/username con sistema follow",
-        "Claim flow: dueños reclaman su local y editan ficha",
-        "Panel admin: moderación, claims, analytics de búsqueda con CSV export",
-        "OG images dinámicas por local, sitemap dinámico y SEO técnico completo",
-        "Catálogo nacional: 1.481 locales en las 16 regiones de Chile",
-        "Listas curadas por temática y por región"
-      ],
-      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop",
-      "gallery": [
-        "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&h=600&fit=crop"
-      ],
-      "demoUrl": "https://hambuscador.cl",
-      "repoUrl": "https://github.com/tomasvergaraj/hambuscador",
-      "category": "Full Stack"
-    },
-    {
-      "id": 10,
-      "title": "Fertomart",
-      "slug": "fertomart-landing",
-      "shortDescription": "Landing premium para empresa de banquetería con 25 años en V Región: galería con lightbox swipeable, reels de video y SEO local agresivo.",
-      "fullDescription": "Landing corporativa construida con Astro para Fertomart, empresa de banquetería con 25 años de experiencia en la Región de Valparaíso. Incluye galería interactiva con carrusel mobile y lightbox swipeable, sección de reels de video estilo redes sociales (cocina, montaje, parrilladas), formulario que arma el mensaje y abre WhatsApp con la cotización lista, panel integrado de reseñas de Google y un trabajo de SEO local profundo apuntado a Hijuelas, Quillota y toda la Quinta Región.",
-      "problem": "Una empresa familiar con 25 años de trayectoria no aparecía en búsquedas locales y no tenía cómo capturar cotizaciones online — todo el contacto era boca a boca.",
-      "solution": "Construí una landing rápida con Astro, optimizada para Core Web Vitals, con schema.org LocalBusiness + FAQ + VideoObject, formulario que abre WhatsApp con el mensaje armado y un panel de reseñas de Google integrado para acumular social proof.",
-      "technologies": [
-        "Astro",
-        "TypeScript",
-        "CSS3",
-        "Vercel",
-        "WhatsApp"
-      ],
-      "features": [
-        "Hero full-screen con fotografía del cordero al palo",
-        "Galería con carrusel mobile + lightbox con swipe",
-        "Reels de video lazy-loaded por viewport (IntersectionObserver)",
-        "Formulario → WhatsApp con mensaje de cotización armado",
-        "Schema.org LocalBusiness + FAQ + VideoObject",
-        "Panel de reseñas de Google integrado",
-        "SEO local optimizado para Hijuelas y V Región"
-      ],
-      "image": "https://fertomart.cl/og-image.jpg",
-      "gallery": [
-        "https://fertomart.cl/og-image.jpg",
-        "https://images.unsplash.com/photo-1544025162-d76694265947?w=1200&h=900&fit=crop",
-        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&h=900&fit=crop"
-      ],
-      "demoUrl": "https://fertomart.cl/",
-      "repoUrl": "https://github.com/tomasvergaraj/fertomart-landing",
-      "category": "Frontend"
-    },
-    {
-      "id": 11,
-      "title": "Bugueño Hormigones",
-      "slug": "bugueno-hormigones",
-      "shortDescription": "Landing corporativa para planta certificada de hormigón en Hijuelas, enfocada en captar cotizaciones desde WhatsApp para toda la Quinta Región.",
-      "fullDescription": "Landing page para Bugueño Hormigones, empresa especializada en venta y despacho de hormigón premezclado en la Quinta Región. Diseñada con foco en conversión rápida: secciones de confianza para mostrar la planta certificada, galería de faenas y flota, cobertura regional visible y CTAs directos a WhatsApp, teléfono y correo. Optimizada para SEO local en Hijuelas y comunas cercanas.",
-      "problem": "Una planta certificada de hormigón con clientela técnica necesitaba una vitrina online profesional que generara confianza y permitiera cotizar rápido sin formularios largos.",
-      "solution": "Construí una landing limpia y rápida con secciones de confianza (planta, certificaciones, flota), galería de proyectos ejecutados y CTAs múltiples a WhatsApp con mensajes pre-armados, optimizada para SEO local.",
-      "technologies": [
-        "React",
-        "Vite",
-        "CSS3",
-        "WhatsApp"
-      ],
-      "features": [
-        "Landing enfocada en cotización rápida",
-        "Posicionamiento local Hijuelas + Quinta Región",
-        "Secciones de confianza: planta, certificaciones, flota",
-        "CTAs directos a WhatsApp, teléfono y correo",
-        "Galería de faenas, flota y proyectos ejecutados",
-        "Cobertura regional y asesoría comercial visible"
-      ],
-      "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1200&h=900&fit=crop",
-      "gallery": [
-        "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1200&h=900&fit=crop",
-        "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&h=900&fit=crop",
-        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&h=900&fit=crop"
-      ],
-      "demoUrl": "https://buguenohormigones.cl/",
-      "repoUrl": "",
-      "category": "Frontend"
-    },
-    {
-      "id": 12,
-      "title": "NexoCotiza",
-      "slug": "nexocotiza",
-      "shortDescription": "Herramienta web para crear cotizaciones profesionales y descargarlas en PDF o Word, 100% en el navegador, sin registro.",
-      "fullDescription": "NexoCotiza es un producto de Nexo Software SpA que permite a pymes y freelancers en Chile crear cotizaciones profesionales y exportarlas a PDF o Word en minutos. Funciona 100% en el navegador, sin backend y sin registro: los datos de la empresa, el logo y el borrador se guardan localmente en IndexedDB. Trata CLP, RUT (validación módulo 11) e IVA chilenos como ciudadanos de primera clase, con una tabla de ítems que calcula neto, IVA y total en tiempo real. Construido con Astro y React, instalable como PWA y operativo offline.",
-      "problem": "Las pymes y freelancers necesitan enviar cotizaciones de aspecto profesional sin pagar software contable ni aprender herramientas complejas, muchas veces desde el celular y sin ganas de crear una cuenta.",
-      "solution": "Desarrollé una herramienta gratuita que arma la cotización y la exporta a PDF o Word directamente en el navegador, con cálculo automático de IVA, validación de RUT y guardado local, sin servidores ni registro.",
-      "technologies": [
-        "Astro",
-        "React",
-        "TypeScript",
-        "TailwindCSS",
-        "IndexedDB",
-        "PWA"
-      ],
-      "features": [
-        "Cotizaciones exportables a PDF y a Word (.docx)",
-        "Cálculo automático de neto, IVA y total",
-        "Validación de RUT chileno (módulo 11) y formato CLP",
-        "Datos de empresa, logo y borrador guardados en el navegador",
-        "Historial de cotizaciones local",
-        "PWA instalable y operación offline"
-      ],
-      "image": "/nexocotiza.png",
-      "gallery": [
-        "/nexocotiza.png",
-        "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=600&fit=crop"
-      ],
-      "demoUrl": "https://cotiza.nexosoftware.cl",
-      "repoUrl": "https://github.com/tomasvergaraj/nexo-cotiza",
-      "category": "Frontend"
-    },
-    {
-      "id": 13,
-      "title": "Nexo Transcriptor",
-      "slug": "nexo-transcriptor",
-      "shortDescription": "App fullstack que transcribe audio a texto con Whisper y lo exporta a Word, con cola de trabajos y progreso en tiempo real.",
-      "fullDescription": "Nexo Transcriptor es una herramienta de Nexo Software SpA que convierte grabaciones de audio en texto editable y lo exporta a un documento Word (.docx). El backend en FastAPI usa faster-whisper (CTranslate2) para transcribir, con una cola persistente Redis + Celery que desacopla la web del procesamiento y reporta el progreso por segmento en tiempo real. El frontend en React permite editar el texto, mostrar marcas de tiempo y descargar el .docx. Todo containerizado con Docker (web, worker, Redis y nginx) y listo para desplegar con Caddy y TLS automático. El audio se procesa en el servidor y se borra apenas termina.",
-      "problem": "Transcribir reuniones, entrevistas o notas de voz a mano es lento y tedioso, y las herramientas en la nube obligan a subir audio sensible a terceros y a crear cuentas.",
-      "solution": "Construí una app fullstack autohospedable que transcribe con Whisper en el servidor, con cola de trabajos para escalar, progreso real por segmento, edición del texto y exportación a Word, sin depender de servicios de terceros.",
-      "technologies": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "Python",
-        "faster-whisper",
-        "Redis",
-        "Celery",
-        "Docker"
-      ],
-      "features": [
-        "Transcripción de audio a texto con faster-whisper (Whisper)",
-        "Cola persistente Redis + Celery, escalable por workers",
-        "Progreso real por segmento con vista previa en vivo",
-        "Edición del texto y marcas de tiempo, exportación a Word (.docx)",
-        "Cancelación de trabajos y recuperación tras recargar la página",
-        "Despliegue con Docker + Caddy (TLS automático)"
-      ],
-      "image": "/nexo-transcriptor.png",
-      "gallery": [
-        "/nexo-transcriptor.png",
-        "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=800&h=600&fit=crop",
-        "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=800&h=600&fit=crop"
-      ],
-      "demoUrl": "https://transcribe.nexosoftware.cl",
-      "repoUrl": "https://github.com/tomasvergaraj/nexo-transcribe",
       "category": "Full Stack"
     }
   ]

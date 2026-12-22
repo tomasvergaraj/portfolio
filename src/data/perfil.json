@@ -1,0 +1,88 @@
+{
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "Astro",
+        "TypeScript",
+        "Tailwind"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "FastAPI",
+        "Spring Boot",
+        "Java",
+        "Python",
+        "Express"
+      ]
+    },
+    {
+      "category": "Datos",
+      "items": [
+        "PostgreSQL",
+        "Prisma",
+        "Drizzle",
+        "PostGIS",
+        "Firebase",
+        "Redis"
+      ]
+    },
+    {
+      "category": "Infraestructura",
+      "items": [
+        "Docker",
+        "Vercel",
+        "VPS Linux",
+        "Cloudflare",
+        "Nginx · Caddy"
+      ]
+    },
+    {
+      "category": "Integraciones",
+      "items": [
+        "Whisper · OCR",
+        "OpenAI · Claude API",
+        "SII · DTE",
+        "Transbank · Webpay",
+        "WhatsApp"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "when": "2026 — Presente",
+      "role": "Full-Stack Developer",
+      "org": "Laudus",
+      "text": "Desarrollo full-stack en un ERP/POS SaaS."
+    },
+    {
+      "when": "2023 — Presente",
+      "role": "Fundador y desarrollador full-stack",
+      "org": "Nexo Software SpA",
+      "text": "Empresa de software a medida y productos SaaS propios. Diseño, desarrollo y operación de plataformas. Lancé Nexo Fitness como primer producto; hoy también están Nexo POS, NexoCotiza y Nexo Factura, que ya emite documentos ante el SII."
+    },
+    {
+      "when": "2021 — 2026",
+      "role": "Técnico TIC y desarrollador de sistemas internos",
+      "org": "Hospital Biprovincial Quillota–Petorca",
+      "text": "Desarrollé una plataforma de rutas para hospitalización domiciliaria, un sistema de horas extraordinarias que lee los PDF con OCR y arma las planillas oficiales, y fichas clínicas para una red aislada de internet. También mantuve el ERP del hospital."
+    },
+    {
+      "when": "2023 — 2025",
+      "role": "Ingeniería en Informática",
+      "org": "IACC",
+      "text": "Formación en desarrollo de software, bases de datos y arquitectura de sistemas."
+    },
+    {
+      "when": "2017 — 2019",
+      "role": "Técnico Superior en TIC",
+      "org": "CFT PUCV",
+      "text": "Base técnica en programación, redes y soporte."
+    }
+  ]
+}
